@@ -34,7 +34,7 @@
 <h2>Projects</h2>
 
 <article>
-    <p class="label">Geospatial Data Science course project &middot; Python <span class="status">In progress</span></p>
+    <p class="label">Geospatial Data Science course project &middot; Instructor: Dr. Jesse Johnson &middot; Python &middot; Oct 2026 &ndash; Present <span class="status">In progress</span></p>
     <h3><a href="https://github.com/benbarlog/GNSS-interference-study">GNSS Interference Hotspots</a></h3>
     <p>
         <strong>Question:</strong> Where is GNSS (GPS) interference spatially clustered, how persistent
@@ -58,13 +58,14 @@
 </article>
 
 <article>
-    <p class="label">Data Visualization course project &middot; Python + Observable &middot; Oct 2026</p>
+    <p class="label">Data Visualization course project &middot; Instructor: Dr. Jesse Johnson &middot; Python + Observable &middot; Oct 2026</p>
     <h3><a href="https://observablehq.com/@benji823/how-terrain-masking-lets-drones-avoid-detection">Terrain Masking &amp; Least-Exposure Routing</a></h3>
     <p>
         Using real USGS 3DEP elevation data around Missoula, MT, this project models where notional
         ground-based radars can see low-altitude drones, then computes routes that minimize the chance
         of detection. It is a simplified line-of-sight simulation on public data, not a realistic threat
-        assessment; all sensor sites and parameters are notional.
+        assessment; all sensor sites and parameters are notional. I was the sole author of the hypothesis,
+        method, and implementation.
     </p>
     <p>
         <strong>Hypothesis:</strong> least-exposure routes pass through lower, more rugged terrain
@@ -81,7 +82,7 @@
     <ul>
         <li>Per-sensor minimum-visible-altitude rasters computed with a radial horizon sweep, validated against GDAL's viewshed</li>
         <li>Radar-style detection model (Swerling I) and a survival-based path cost (&minus;ln(1 &minus; P)) solved exactly with Dijkstra / A*</li>
-        <li>Paired Wilcoxon signed-rank tests with Holm correction over 4,200 routes: 10 randomized sensor layouts, 20 start&ndash;goal pairs, and 7 flight altitudes from 10 to 300 m</li>
+        <li>Paired Wilcoxon signed-rank tests with Holm correction across 10 randomized sensor layouts, 20 start&ndash;goal pairs, and three flight altitudes</li>
         <li>Cost-to-go flow field showing the least-exposure heading from every cell, in an interactive Observable notebook</li>
     </ul>
     <p><a href="https://observablehq.com/@benji823/how-terrain-masking-lets-drones-avoid-detection">View the interactive Observable notebook</a> &middot; <a href="https://github.com/benbarlog/Terrain-masking">Source on GitHub</a></p>
@@ -89,7 +90,21 @@
 </article>
 
 <article>
-    <p class="label">Geospatial Data Science course project &middot; Python + QGIS &middot; Aug &ndash; Sep 2026</p>
+    <p class="label">Arduino + C++ + Python &middot; Sep 2026</p>
+    <h3>Ultrasonic Scanning Sonar</h3>
+    <p>
+        A servo-swept ultrasonic scanner that maps a 180&deg; slice of a room. An Arduino Uno sweeps an
+        HC-SR04 sensor and streams angle&ndash;distance readings over serial to a live polar plot.
+    </p>
+    <ul>
+        <li>Non-blocking servo timing and 6-sample per-angle averaging to reduce noise</li>
+        <li>Detected a test object at 25 cm</li>
+    </ul>
+    <p class="tools">Arduino Uno &middot; HC-SR04 &middot; C++ &middot; Python</p>
+</article>
+
+<article>
+    <p class="label">Geospatial Data Science course project &middot; Instructor: Dr. Jesse Johnson &middot; Python + QGIS &middot; Aug &ndash; Sep 2026</p>
     <h3>Housing Affordability in Recreation-Amenity Counties</h3>
     <p>
         Tested whether counties with strong outdoor-recreation access and little high-wage industry are
@@ -101,6 +116,17 @@
         <li>Caught and corrected a boundary-data error that overstated eastern national-forest land by up to 55 percentage points</li>
     </ul>
     <p class="tools">Python &middot; GeoPandas &middot; statsmodels &middot; QGIS</p>
+</article>
+
+<article>
+    <p class="label">Self-study &middot; Python &middot; Aug 2026</p>
+    <h3>Swarm Intelligence Self-Study</h3>
+    <p>
+        Built an interactive 2D drone-swarm simulator (boids flocking, noisy range-limited sensing,
+        Kalman filtering) and used it to study how individual parameters and sensor noise affect
+        swarm cohesion.
+    </p>
+    <p class="tools">Python</p>
 </article>
 
 <article>
